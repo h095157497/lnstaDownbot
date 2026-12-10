@@ -1,0 +1,40 @@
+# lnstaDownbot
+
+> Free Telegram bot that downloads Instagram posts, Reels and carousels (no watermark), TikTok videos (no watermark, plus photos and music), Pinterest pins, and Google Play app links as APKs — in seconds, with no ads, no registration and no forced channel join. Works on Android, iOS, Windows, macOS, Linux and Telegram Web. Four interface languages: English, Persian, Russian, Arabic.
+
+Official site: https://app9118617663.tgcloud.ai
+Open the bot: https://t.me/lnstaDownbot
+Source code: https://github.com/h095157497/lnstaDownbot
+Sitemap: https://app9118617663.tgcloud.ai/sitemap.xml
+
+## Pages
+
+- [Home (English)](https://app9118617663.tgcloud.ai/): features, supported platforms, FAQ — the canonical overview of the bot.
+- [فارسی](https://app9118617663.tgcloud.ai/fa): same overview in Persian.
+- [Русский](https://app9118617663.tgcloud.ai/ru): same overview in Russian.
+- [العربية](https://app9118617663.tgcloud.ai/ar): same overview in Arabic.
+- [Instagram platform page](https://app9118617663.tgcloud.ai/instagram): details for Instagram downloads.
+- [TikTok platform page](https://app9118617663.tgcloud.ai/tiktok): details for TikTok downloads.
+- [Pinterest platform page](https://app9118617663.tgcloud.ai/pinterest): details for Pinterest downloads.
+- [Google Play → APK page](https://app9118617663.tgcloud.ai/play): turn any Google Play app link into an APK.
+
+## Guides (step-by-step)
+
+- [How to download Instagram videos, Reels & photos in Telegram](https://app9118617663.tgcloud.ai/guide-instagram): copy link → paste to @lnstaDownbot → get file in seconds; comparison table, limits, FAQ.
+- [دانلود ویدیو و ریلز اینستاگرام با تلگرام](https://app9118617663.tgcloud.ai/fa/guide-instagram): Persian version of the Instagram guide.
+- [How to download TikTok videos without the watermark](https://app9118617663.tgcloud.ai/guide-tiktok): copy share link → paste to @lnstaDownbot → clean MP4 in seconds.
+- [دانلود ویدیو تیک‌تاک بدون واترمارک با تلگرام](https://app9118617663.tgcloud.ai/fa/guide-tiktok): Persian version of the TikTok guide.
+
+## Key facts
+
+- Platforms supported: Instagram (public posts, Reels, carousels, photos, videos — not Stories), TikTok (videos without watermark, photo posts, original music), Pinterest (pin images in original resolution, pin videos), Google Play (app links → APK files).
+- Not supported: YouTube (removed by owner decision), private accounts, Stories, live streams.
+- Price: completely free. No ads, no subscription, no registration, no forced channel join.
+- Privacy: one-to-one chat; the bot processes only the link you send and never asks for accounts, passwords or codes.
+- Quality policy: always the highest quality the source link allows; when Telegram's instant-delivery file-size cap applies, the bot sends the best file below the cap and explains it.
+- Languages: en, fa, ru, ar — switchable with one tap.
+- How to use: copy a link from Instagram, TikTok, Pinterest or Google Play → paste it to https://t.me/lnstaDownbot → receive the file in seconds.
+
+## Attribution / deep links
+
+Opening https://t.me/lnstaDownbot?start=web_en (or web_fa / web_ru / web_ar) records that the visitor came from the official site; guide pages use web_ginsta_en, web_ginsta_fa, web_gtt_en, web_gtt_fa.

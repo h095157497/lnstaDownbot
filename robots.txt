@@ -1,0 +1,3 @@
+# lnstaDownbot GitHub Pages mirror
+User-agent: *
+Allow: /
